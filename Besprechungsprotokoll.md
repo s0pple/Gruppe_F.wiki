@@ -1,0 +1,1 @@
+Hier werden in Zukunft die Sitzungen protokolliert
