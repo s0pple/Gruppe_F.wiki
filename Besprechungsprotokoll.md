@@ -1,5 +1,3 @@
-# Beschlüsse
-
 # 17.03.2024 
 ## **Varia**
 
@@ -16,6 +14,11 @@ Kanban Board besprochen:
 * Kanban angeschaut.
 
 # 24.03.2024
-To-Do / Zu Besprechen: 
+## Besprechung
+Neue To-Do's:
 * Projekt Struktur verstehen. 
 * Aufgaben L4.
+
+## Beschlüsse
+RH schaut Protokolle an.
+Jeder schaut individuell die Struktur an und versucht diese zu verstehen.
