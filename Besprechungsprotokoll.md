@@ -20,5 +20,5 @@ Neue To-Do's:
 * Aufgaben L4.
 
 ## Beschlüsse
-RH schaut Protokolle an.
-Jeder schaut individuell die Struktur an und versucht diese zu verstehen.
+* RH schaut Protokolle an. 
+* Jeder schaut individuell die Struktur an und versucht diese zu verstehen.
