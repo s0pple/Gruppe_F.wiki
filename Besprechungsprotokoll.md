@@ -19,6 +19,9 @@ Neue To-Do's:
 * Projekt Struktur verstehen. 
 * Aufgaben L4.
 
+Besprochen: Stand der Dinge besprochen inklusive, BPMN, Aufgaben Woche 4 und Projekt Struktur.
+
+
 ## Beschlüsse
 * RH schaut Protokolle an. 
 * Jeder schaut individuell die Struktur an und versucht diese zu verstehen.
