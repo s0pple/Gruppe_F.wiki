@@ -25,3 +25,10 @@ Besprochen: Stand der Dinge besprochen inklusive, BPMN, Aufgaben Woche 4 und Pro
 ## Beschlüsse
 * RH schaut Protokolle an. 
 * Jeder schaut individuell die Struktur an und versucht diese zu verstehen.
+
+# 07.04.2024
+## Besprechung
+Neue To-Do's:
+
+
+## Beschlüsse
