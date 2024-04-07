@@ -30,6 +30,7 @@ Besprochen: Stand der Dinge besprochen inklusive, BPMN, Aufgaben Woche 4 und Pro
 ## Besprechung
 -Auftragsanalyse gemacht / Anforderungen angeschaut
 Neue To-Do's:
+-Guidlines anschauen bis nächstes Mal.
 
 
 ## Beschlüsse
