@@ -29,7 +29,8 @@ Besprochen: Stand der Dinge besprochen inklusive, BPMN, Aufgaben Woche 4 und Pro
 # 07.04.2024
 ## Besprechung
 -Auftragsanalyse gemacht / Anforderungen angeschaut
-Neue To-Do's:
+
+## Neue To-Do's:
 -Guidlines anschauen bis nächstes Mal.
 
 
