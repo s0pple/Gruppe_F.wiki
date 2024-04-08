@@ -1,0 +1,3 @@
+See the our Miro Board for a more intrinsique planing and organisation:
+
+https://miro.com/welcomeonboard/SzJYd1pEVE12a1RXSklzUDlsSEdEcGwxVk84RW5sNml1ZHhLSE1IMnBzOGlhU3g5Sm52YmN6QVJjU1dQOWFVcnwzNDU4NzY0NTY2ODE3OTAyNzI0fDI=?share_link_id=666447381711
