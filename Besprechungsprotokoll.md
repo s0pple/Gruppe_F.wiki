@@ -45,6 +45,4 @@ Next steps besprochen:
 * GitHub Copilot Beta (Alli)
 
 
-## Neue To-Do's:
-
 
