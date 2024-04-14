@@ -36,3 +36,15 @@ Aufgaben besprochen
 
 
 ## Beschlüsse
+
+# 14.04.2024
+## Besprechung
+Next steps besprochen: 
+* UML erstellen (OG)
+* GitHub aufetzten (RH)
+* GitHub Copilot Beta (Alli)
+
+
+## Neue To-Do's:
+
+
