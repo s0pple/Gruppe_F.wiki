@@ -47,9 +47,9 @@ Next steps besprochen:
 
 # 15.04.2024
 ## Besprechung mit Phillip, Coaching Session
-*Library "pqt5" (pykt5 designer)oder so verwenden, ist am besten für GUI und Interaktion. (pkinter ist weniger schön)
-*Pfad nie absolut "globaler Pfad" sondern relativer Pfad verwenden. (Pfad ab Python-Ordner)
-*GUI ist zweitrangig, Funktionalität ist wichtiger, da GUI nur 10 Punkte gibt. Die Artefakte sind wichtiger. Zuerst sollte das Programm funktionieren, danach sollte erst auf GUI geachtet werden. Aufgabe auf nächstes Mal: Programm ergänzen um Room hinzufügen zu können.
+* Library "pqt5" (pykt5 designer)oder so verwenden, ist am besten für GUI und Interaktion. (pkinter ist weniger schön)
+* Pfad nie absolut "globaler Pfad" sondern relativer Pfad verwenden. (Pfad ab Python-Ordner)
+* GUI ist zweitrangig, Funktionalität ist wichtiger, da GUI nur 10 Punkte gibt. Die Artefakte sind wichtiger. Zuerst sollte das Programm funktionieren, danach sollte erst auf GUI geachtet werden. Aufgabe auf nächstes Mal: Programm ergänzen um Room hinzufügen zu können.
 
 
 
