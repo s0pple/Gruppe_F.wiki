@@ -8,7 +8,8 @@
 Buckets besprochen und umbenannt. Hausaufgaben "Übungen Woche 3" besprochen.
 Sitzungen werden ab jetzt protokolliert.
 
-# 18.03.2024 Coaching Session
+# 18.03.2024 
+##Coaching Session
 Kanban Board besprochen:
 * Code Conventions --> in Progress verschoben.
 * Kanban angeschaut.
@@ -43,6 +44,13 @@ Next steps besprochen:
 * UML erstellen (OG)
 * GitHub aufetzten (RH)
 * GitHub Copilot Beta (Alli)
+
+# 15.04.2024
+## Besprechung mit Phillip, Coaching Session
+*Library "pqt5" (pykt5 designer)oder so verwenden, ist am besten für GUI und Interaktion. (pkinter ist weniger schön)
+*Pfad nie absolut "globaler Pfad" sondern relativer Pfad verwenden. (Pfad ab Python-Ordner)
+*GUI ist zweitrangig, Funktionalität ist wichtiger, da GUI nur 10 Punkte gibt. Die Artefakte sind wichtiger. Zuerst sollte das Programm funktionieren, danach sollte erst auf GUI geachtet werden. Aufgabe auf nächstes Mal: Programm ergänzen um Room hinzufügen zu können.
+
 
 
 
