@@ -56,7 +56,13 @@ Next steps besprochen:
 ## Besprechung
 * Coaching von letzter Woche besprochen.
 * UML besprochen und Feedback gegeben.
-* 
+* GitHub angeschaut und Github Desktop besprochen.
+* Code Conventions angeschaut.
+
+## Besprechung
+* Repository fixen Robin
+* Kanban User Stories Vaagi
+
 
 
 
