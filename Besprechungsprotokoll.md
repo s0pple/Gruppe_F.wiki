@@ -60,8 +60,9 @@ Next steps besprochen:
 * Code Conventions angeschaut, wir
 
 ## Beschlüsse
-* Repository fixen Robin
-* Kanban User Stories Vaagi
+* Repository fixen. Robin.
+* Kanban User Stories. Vaagi.
+* Code Conventions vorgehen festhalten. Konzept erstellen. Michael.
 
 
 
