@@ -52,7 +52,7 @@ Next steps besprochen:
 * GUI ist zweitrangig, Funktionalität ist wichtiger, da GUI nur 10 Punkte gibt. Die Artefakte sind wichtiger. Zuerst sollte das Programm funktionieren, danach sollte erst auf GUI geachtet werden. Aufgabe auf nächstes Mal: Programm ergänzen um Room hinzufügen zu können.
 
 
-21.04.2024
+# 21.04.2024
 ## Besprechung
 * Coaching von letzter Woche besprochen.
 * UML besprochen und Feedback gegeben.
@@ -65,7 +65,7 @@ Next steps besprochen:
 * Code Conventions vorgehen festhalten. Konzept erstellen. Michael.
 
 
-28.04.2024
+# 28.04.2024
 ## Besprechung
 * Code Conventions angeschaut
 * Kanban Board besprochen
