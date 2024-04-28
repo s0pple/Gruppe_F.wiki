@@ -65,5 +65,12 @@ Next steps besprochen:
 * Code Conventions vorgehen festhalten. Konzept erstellen. Michael.
 
 
+28.04.2024
+## Besprechung
+* Code Conventions angeschaut
+* Kanban Board besprochen
+* User Stories zugeteilt
+
+
 
 
