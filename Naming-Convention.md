@@ -5,10 +5,15 @@ Die Codeconventions werden benötigt, um einheitlichen und gut lesbaren Code zu 
 
 ## Naming
 Packages:	lower_with_under	Snake Case
+
 Modules:	lower_with_under	Snake Case
-Classes	CapWords	CamelCase
-Exceptiones	CapWords	Camel Case
+
+Classes:	CapWords	        CamelCase
+
+Exceptiones	CapWords	        Camel Case
+
 Functions	lower_with_under	Snake Case
+
 Methodes	lower_with_under	Snake Case
 
 ## Kommentare
