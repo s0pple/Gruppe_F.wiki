@@ -1,4 +1,4 @@
-# Codeconventions
+
 
 ## Einführung
 Die Codeconventions werden benötigt, um einheitlichen und gut lesbaren Code zu generieren. Die definierten Formatierungen und benutzerfreundliche Kommentare erleichtern die Zusammenarbeit in Gruppe F.
