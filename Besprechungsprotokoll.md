@@ -72,5 +72,7 @@ Next steps besprochen:
 * User Stories zugeteilt
 
 
-
-
+# 29.04.2024
+* Coaching von letzter Woche besprochen.
+- Ist gedacht, dass man mit Project_Example anfängt, oder Project_structre? Was ist empfohlen?
+- 
