@@ -76,3 +76,11 @@ Next steps besprochen:
 * Coaching von letzter Woche besprochen.
 - Ist gedacht, dass man mit Project_Example anfängt, oder Project_structre? Was ist empfohlen?
 - 
+
+# 13.05.2024
+## Coaching (Privat mit Charuta und Philip)
+- Projektstruktur anpassen auf UE3 und Project_Example (sodass Main gebraucht wird um andere Funktionen aufzurufen)
+- Sprache von Github muss nicht einheitlich sein, nicht bewertungsrelevant (ist für unsere Organisation) = Charuta
+- Philip hat noch relativ viel Theorie Knowledge gedropped, jedoch nicht alles verstanden und nach 1,5h mit Charuta, war ich nicht gerade sehr aufnahmefähig. Versuche trotzdem das besprochene aufzuzählen.
+- Decorator genauer besprochen, wieso wir diesen verwenden, dass so keine Instanz ersteht (self), jedoch irgendwie bei verschiedenen Prozessoren man gleichzeitig zugreift, es gar kein Speicher verfügbar ist für das? Aber hat gesagt es sei oke, man muss glaub irgendwie noch in der Klasse den Konstruktor hinzufügen und kann später mit Decorators arbeiten.
+- SQL Anfrage hat ihm die Art nicht gefallen wie ich (Oli) es gemacht habe, hat es als Hardcode bezeichnet, er hat es nachher irgendwie anders gemacht, sodass jede SQL Anfrage nacher ein Objekt bildet, das macht es anscheinend bei meiner Query nicht...
