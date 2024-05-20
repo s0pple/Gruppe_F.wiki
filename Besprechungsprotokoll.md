@@ -97,3 +97,4 @@ Next steps besprochen:
 ## Besprochen
 * Coaching 27.05.2024 11:15 - 12:00 Coaching
 * Coaching 03.06.2024 11:15 - 12:00 Coaching
+* 01.06 11:00 Code Sesh @Olten
