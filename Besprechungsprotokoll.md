@@ -95,5 +95,5 @@ Vaagi = HotelManager gut vorausgekommen.
 Alle lokal begonnen zu coden.
 
 ## Besprochen
-Coaching 27.05.2024 11:15 - 12:00 Coaching
-Coaching 03.06.2024 11:15 - 12:00 Coaching
+* Coaching 27.05.2024 11:15 - 12:00 Coaching
+* Coaching 03.06.2024 11:15 - 12:00 Coaching
