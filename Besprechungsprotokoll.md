@@ -85,3 +85,11 @@ Next steps besprochen:
 - Decorator genauer besprochen, wieso wir diesen verwenden, dass so keine Instanz ersteht (self), jedoch irgendwie bei verschiedenen Prozessoren man gleichzeitig zugreift, es gar kein Speicher verfügbar ist für das? Aber hat gesagt es sei oke, man muss glaub irgendwie noch in der Klasse den Konstruktor hinzufügen und kann später mit Decorators arbeiten.
 - SQL Anfrage hat ihm die Art nicht gefallen wie ich (Oli) es gemacht habe, hat es als Hardcode bezeichnet, er hat es nachher irgendwie anders gemacht, sodass jede SQL Anfrage nacher ein Objekt bildet, das macht es anscheinend bei meiner Query nicht...
 - Ich glaube er hat noch etwas mit der DB und der dazugehörigen Funktionen angepasst, da ich es mit meinem Buder aufgesetzt habe, das empfand Philip als verbesserwürdig. Glaub die Funktion scope() oder so hies es, wobei irgendwie wenn mehere es Nutzen es zusammen betrachetet wird und nicht wie vorher seperat. Das gäbe Probleme wenn jemand was verändert, und die Nachfolgenden das benutzen und führt irgendwie zu Wartezeiten...?
+
+
+# 20.05.2024
+## Stand Aktuell
+
+RH = Usermanger drann, user story bis nächste woche als Ziel --> Sobald user manager fertig Vaagi Informieren.
+Vaagi = HotelManager gut vorausgekommen.
+Alle lokal begonnen zu coden.
