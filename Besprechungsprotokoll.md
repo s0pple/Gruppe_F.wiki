@@ -90,9 +90,9 @@ Next steps besprochen:
 # 20.05.2024
 ## Stand Aktuell
 
-RH = Usermanger drann, user story bis nächste woche als Ziel --> Sobald user manager fertig Vaagi Informieren.
-Vaagi = HotelManager gut vorausgekommen.
-Alle lokal begonnen zu coden.
+* RH = Usermanger drann, user story bis nächste woche als Ziel --> Sobald user manager fertig Vaagi Informieren.
+* Vaagi = HotelManager gut vorausgekommen.
+* Alle lokal begonnen zu coden.
 
 ## Besprochen
 * Coaching 27.05.2024 11:15 - 12:00 Coaching
