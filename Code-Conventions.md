@@ -23,7 +23,7 @@ Methodes	lower_with_under	Snake Case
 
 ## Einrückung und Formatierung
 Einrückungen sollten mit 1 Tabstopp erfolgen, um die Lesbarkeit zu verbessern und eine konsistente Struktur im gesamten Code zu gewährleisten.
-Die Zeilenlänge sollte 79 Zeichen nicht überschreiten, um das Lesen des Codes auf verschiedenen Bildschirmgrößen zu erleichtern.
+
 
 
 
